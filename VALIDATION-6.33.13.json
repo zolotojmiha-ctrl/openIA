@@ -1,0 +1,16 @@
+{
+  "release": "6.33.13",
+  "source_commit": "662c28aed0e388b17dbd613726d463f774998480",
+  "candidate_commit": "5a5ed486b42a1fe6394f058749576cb0bef1c255",
+  "outer_sha256": "c2a9ad179cc3694328f5207a36b2b9fc5de04b13229bc053dd4f4f3317e47f8f",
+  "owner_signatures_verified": true,
+  "upgrade_from": "6.33.12",
+  "encrypted_restores": 1,
+  "restored_tables": 173,
+  "restored_files": 9,
+  "application_tests_passed": 185,
+  "postgres_tests_passed": 6,
+  "packaging_tests_passed": 2,
+  "owner_signing_tests_passed": 5,
+  "production_installed": false
+}
