@@ -1,0 +1,36 @@
+{
+  "version": "6.33.14",
+  "source_commit": "77192cd16f43746af13e39404df2bea3f0a23e15",
+  "archive": "openIA-6.33.14-update.zip",
+  "archive_sha256": "43b419db474f546cd5c8023bef97775af2728fdeb2e80a86087124f3eacff5e6",
+  "archive_files": 1091,
+  "excluded_service_entries": 282,
+  "installer": "install-6.33.14.sh",
+  "installer_sha256": "f04a09e23fba51d3f19def435e5b7c5f3678116739a2101842c10c36d60796fd",
+  "known_release_commits": {
+    "662c28aed0e388b17dbd613726d463f774998480": "6.33.13"
+  },
+  "status": "candidate",
+  "ready_for_install": true,
+  "published": false,
+  "production_installed": false,
+  "max_default_enabled": false,
+  "live_max_checked": false,
+  "signature_required": true,
+  "signature_created": true,
+  "checksums": "SHA256SUMS-6.33.14",
+  "signature": "SHA256SUMS-6.33.14.sig",
+  "signing_public_key_sha256": "e2f6b26419ccb10faa61baf1cfb5a0ea53f499da8803f23f0dd0df3f420aa3e4",
+  "owner_restore_confirmation": {
+    "restored": true,
+    "backup_sha256": "62a78fc956b0b8b43952c8bc2376641199386b04a0e847f26e05ebdceaf2e300",
+    "verified_at": "2026-11-15T11:56:08+00:00",
+    "kind": "owner_attestation_not_automatic_restore"
+  },
+  "restore_validation_basis": {
+    "release": "6.33.1",
+    "signed_metadata_sha256": "337e412b6508de802e6a143dd52fbb494b8d3aa6f322bd870d97db111eef5330",
+    "note": "Prior real restore validation reused; no new real restore claimed. Installer makes a fresh production checkpoint."
+  },
+  "signed_at": "2026-12-01T05:38:25.976388+00:00"
+}
