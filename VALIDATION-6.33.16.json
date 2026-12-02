@@ -1,0 +1,13 @@
+{
+  "release": "6.33.16",
+  "source_commit": "6c5dd310264572a7c36609a504beaad20466a45f",
+  "candidate_commit": "8d7acd4fa8c9285f9006ddd656509da5ac792d22",
+  "outer_sha256": "6e434622651660d93e111a3ebdfb1ebdd6004714b6c929d48d9684162a1b8120",
+  "owner_signatures_verified": true,
+  "upgrade_from": "6.33.14",
+  "encrypted_restores": 1,
+  "restored_tables": 173,
+  "restored_files": 8,
+  "postgres_tests_passed": 180,
+  "production_installed": false
+}
