@@ -1,0 +1,23 @@
+{
+  "version": "6.33.15",
+  "source_commit": "f7d8027768c20bbbba2c3681b410c145448c7ddc",
+  "archive": "openIA-6.33.15-update.zip",
+  "archive_sha256": "851f5ece24a20ad61b28bff8bdd185b58551aa84d43b98d84391ec8f136c2565",
+  "archive_files": 1094,
+  "excluded_service_entries": 283,
+  "installer": "install-6.33.15.sh",
+  "installer_sha256": "9e54af028dff483510aa7207f19e905df538fa332d711c8b1a18f207cb125409",
+  "known_release_commits": {
+    "77192cd16f43746af13e39404df2bea3f0a23e15": "6.33.14"
+  },
+  "status": "candidate",
+  "ready_for_install": false,
+  "published": false,
+  "production_installed": false,
+  "max_default_enabled": false,
+  "live_max_checked": false,
+  "signature_required": true,
+  "signature_created": false,
+  "checksums": "SHA256SUMS-6.33.15",
+  "signature": "SHA256SUMS-6.33.15.sig"
+}
